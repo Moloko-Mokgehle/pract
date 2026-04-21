@@ -1,1 +1,1 @@
-This is version from branch A
+This is the merged document from both branches
